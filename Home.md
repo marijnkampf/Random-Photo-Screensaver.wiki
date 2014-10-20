@@ -1,7 +1,6 @@
 Welcome to the Random-Photo-Screensaver wiki!
 =============================================
 
-
 Features & Benefits RPS 4 Beta
 --------
 - Media
@@ -39,3 +38,5 @@ Features & Benefits RPS 4 Beta
     - [ ] Load website
     - [ ] Kiosk mode (require password/pin for all options but browsing)
     - [ ] Record last x photos shown
+
+[Suggest a new feature by opening an issue](https://github.com/marijnkampf/Random-Photo-Screensaver/issues/new)
