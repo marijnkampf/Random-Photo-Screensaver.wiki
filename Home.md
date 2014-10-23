@@ -26,6 +26,7 @@ Features & Benefits RPS 4 Beta
             - [ ] View sequential previous photo in folder (up/down keys)
     - [x] Navigate through previous photos (left/right keys)
 - Keyboard shortcuts
+    - [ ] Exit on mouse movement
     - [x] Select monitor (1...9 / 0: all)
     - [x] Delete current file(s) (to recycling bin)
     - [x] Open current file(s) in explorer
@@ -44,4 +45,4 @@ Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Rando
 
 Bugs
 ====
-[ ] Store settings from Screen saver Config (add Save button?)
+- [ ] Store settings from Screen saver Config (add Save button?)
