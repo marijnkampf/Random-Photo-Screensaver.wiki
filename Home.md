@@ -37,7 +37,7 @@ Features & Benefits RPS 4 Beta
 - Miscellaneous
     - [ ] Load website
     - [ ] Kiosk mode (require password/pin for all options but browsing)
-    - [ ] Record last x photos shown
+    - [ ] Record last x photos shown / Resume with last picture, have last # history available?
     - [ ] Update checker / (automatic) installer
 
 Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Random-Photo-Screensaver/issues/new) or [online form on abScreensavers.com](http://www.abscreensavers.com/contact)
