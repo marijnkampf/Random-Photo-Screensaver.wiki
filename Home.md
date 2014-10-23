@@ -41,3 +41,7 @@ Features & Benefits RPS 4 Beta
     - [ ] Update checker / (automatic) installer
 
 Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Random-Photo-Screensaver/issues/new) or [online form on abScreensavers.com](http://www.abscreensavers.com/contact)
+
+Bugs
+====
+[ ] Store settings from Screen saver Config (add Save button?)
