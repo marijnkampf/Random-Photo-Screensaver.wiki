@@ -46,3 +46,5 @@ Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Rando
 Bugs
 ====
 - [ ] Store settings from Screen saver Config (add Save button?)
+- [ ] Stretch small images
+- [ ] avi movies stay stuck on screen
