@@ -34,7 +34,7 @@ Features & Benefits RPS 4 Beta
     - [ ] Rotate (Exif save)
 - Wallpapers
     - [x] Set wallpaper (never, daily, every run)
-    - [ ] Set wallpaper from shortcut (W key)
+    - [x] Set wallpaper from shortcut (W key)
 - Miscellaneous
     - [ ] Load website
     - [ ] Kiosk mode (require password/pin for all options but browsing)
