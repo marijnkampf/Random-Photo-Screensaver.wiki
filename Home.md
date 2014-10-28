@@ -48,4 +48,4 @@ Bugs
 - [x] Store settings from Screen saver Config (add Save button?)
 - [x] Fix single quotes in file/folder names
 - [ ] Stretch small images
-- [ ] avi movies stay stuck on screen
+- [x] Bugfix: avi movies stay stuck on screen
