@@ -11,14 +11,14 @@ Features & Benefits RPS 4 Beta
 - Image database (instant access to all file once indexed)
     - [ ] Filters on filename / metadata
     - [x] Hide system attribute hidden files
-    - [ ] Better/easier selection of folders to include / exclude
+    - [x] Better/easier selection of folders to include / exclude
 - Multi monitor support
     - [x] Synchorised / non-synchronised changing of images
 - Show
     - [x] Clock (none, current time, running time)
     - [x] Filenames
     - [x] Fit images to screen
-    - [ ] Don't scale up small images
+    - [x] Don't scale up small images
 - Slideshow
     - Ordering
         - [x] Sequential
@@ -47,5 +47,5 @@ Bugs
 ====
 - [x] Store settings from Screen saver Config (add Save button?)
 - [x] Fix single quotes in file/folder names
-- [ ] Stretch small images
+- [x] Stretch small images
 - [x] Bugfix: avi movies stay stuck on screen
