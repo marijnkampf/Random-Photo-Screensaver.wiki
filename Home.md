@@ -23,7 +23,7 @@ Features & Benefits RPS 4 Beta
     - Ordering
         - [x] Sequential
         - [x] Random
-            - [ ] View sequential previous photo in folder (up/down keys)
+            - [x] View sequential previous photo in folder (up/down keys)
     - [x] Navigate through previous photos (left/right keys)
 - Keyboard shortcuts
     - [ ] Exit on mouse movement
