@@ -8,7 +8,7 @@ Features & Benefits RPS 4 Beta
     - [x] Animated gifs
     - [x] Videos
     - [ ] Stretch panoramas
-    - [ ] RAW files
+    - [x] RAW files
 - Image database (instant access to all file once indexed)
     - [ ] Filters on filename / metadata
     - [x] Hide system attribute hidden files
