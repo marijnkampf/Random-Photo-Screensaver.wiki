@@ -53,3 +53,4 @@ Bugs
 - [x] Stretch small images
 - [x] Bugfix: avi movies stay stuck on screen
 - [ ] Don't show images outside folder select (purge from DB?)
+- [ ] Set correct screensaver bounds in preview
