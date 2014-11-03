@@ -52,3 +52,4 @@ Bugs
 - [x] Fix single quotes in file/folder names
 - [x] Stretch small images
 - [x] Bugfix: avi movies stay stuck on screen
+- [ ] Don't show images outside folder select (purge from DB?)
