@@ -26,12 +26,14 @@ Features & Benefits RPS 4 Beta
         - [x] Random
             - [x] View sequential previous photo in folder (up/down keys)
     - [x] Navigate through previous photos (left/right keys)
+    - [ ] Use shift, ctrl + alt to skip multiple images
 - Keyboard shortcuts
     - [x] Exit on mouse movement
     - [x] Select monitor (1...9 / 0: all)
     - [x] Delete current file(s) (to recycling bin)
     - [x] Open current file(s) in explorer
     - [ ] Open current file(s) in custom editor
+    - [ ] Automatically rotate images according to exif data
     - [ ] Rotate (Exif save)
 - Wallpapers
     - [x] Set wallpaper (never, daily, every run)
