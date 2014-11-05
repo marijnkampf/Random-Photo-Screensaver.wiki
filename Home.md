@@ -57,3 +57,4 @@ Bugs
 - [x] Don't show images outside folder select (purge from DB?)
 - [x] Set correct screensaver bounds in preview
 - [ ] Config: Disable show selected folders when in manual edit mode.
+- [ ] Cache config settings in C# as playing videos causes DOM to be slow/not available
