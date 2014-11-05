@@ -13,6 +13,7 @@ Features & Benefits RPS 4 Beta
     - [ ] Filters on filename / metadata
     - [x] Hide system attribute hidden files
     - [x] Better/easier selection of folders to include / exclude
+    - [ ] Exclude all subfolders
 - Multi monitor support
     - [x] Synchorised / non-synchronised changing of images
 - Show
