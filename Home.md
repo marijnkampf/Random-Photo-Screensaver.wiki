@@ -55,3 +55,4 @@ Bugs
 - [x] Bugfix: avi movies stay stuck on screen
 - [x] Don't show images outside folder select (purge from DB?)
 - [x] Set correct screensaver bounds in preview
+- [ ] Config: Disable show selected folders when in manual edit mode.
