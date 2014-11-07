@@ -33,7 +33,7 @@ Features & Benefits RPS 4 Beta
     - [x] Select monitor (1...9 / 0: all)
     - [x] Delete current file(s) (to recycling bin)
     - [x] Open current file(s) in explorer
-    - [ ] Open current file(s) in custom editor
+    - [x] Open current file(s) in custom editor [ctrl + e]
     - [x] Automatically rotate images according to exif data
     - [x] Rotate (Exif save)
 - Wallpapers
