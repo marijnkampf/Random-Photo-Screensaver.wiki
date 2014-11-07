@@ -39,6 +39,9 @@ Features & Benefits RPS 4 Beta
 - Wallpapers
     - [x] Set wallpaper (never, daily, every run)
     - [x] Set wallpaper from shortcut (W key)
+- Configuration
+    - [ ] Allow css local settings/layout override 
+    - [ ] Use GUI to alter fonts/positions/colours/etc of elements (clock, filename, ...)
 - Miscellaneous
     - [ ] Load website
     - [ ] Kiosk mode (require password/pin for all options but browsing)
