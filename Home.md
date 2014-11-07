@@ -7,7 +7,7 @@ Features & Benefits RPS 4 Beta
     - [x] Photo formats
     - [x] Animated gifs
     - [x] Videos
-    - [ ] Stretch panoramas
+    - [x] Stretch panoramas
     - [x] RAW files
 - Image database (instant access to all file once indexed)
     - [ ] Filters on filename / metadata
@@ -34,8 +34,8 @@ Features & Benefits RPS 4 Beta
     - [x] Delete current file(s) (to recycling bin)
     - [x] Open current file(s) in explorer
     - [ ] Open current file(s) in custom editor
-    - [ ] Automatically rotate images according to exif data
-    - [ ] Rotate (Exif save)
+    - [x] Automatically rotate images according to exif data
+    - [x] Rotate (Exif save)
 - Wallpapers
     - [x] Set wallpaper (never, daily, every run)
     - [x] Set wallpaper from shortcut (W key)
