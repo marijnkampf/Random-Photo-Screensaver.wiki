@@ -28,6 +28,7 @@ Features & Benefits RPS 4 Beta
             - [x] View sequential previous photo in folder (up/down keys)
     - [x] Navigate through previous photos (left/right keys)
     - [x] Use shift, ctrl + alt to skip multiple images
+    - [ ] Additional animations
 - Keyboard shortcuts
     - [x] Exit on mouse movement
     - [x] Select monitor (1...9 / 0: all)
