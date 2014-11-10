@@ -55,4 +55,4 @@ To target a specific monitor use .monitor#, for example to show the filename on 
   right: 0.25em;
 }
 
-If you make your own customistions please let send me your custom.monitor.css at marijn@abscreensavers.com. I might include it as default or alternative settings in next versions.
+If you make your own customistions please let send me your custom.monitor.css at marijn at abscreensavers dot com. I might include it as default or alternative settings in next versions.
