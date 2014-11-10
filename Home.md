@@ -28,7 +28,7 @@ Features & Benefits RPS 4 Beta
             - [x] View sequential previous photo in folder (up/down keys)
     - [x] Navigate through previous photos (left/right keys)
     - [x] Use shift, ctrl + alt to skip multiple images
-    - [ ] Additional animations
+    - [x] Additional & selectable transition animations/effects
 - Keyboard shortcuts
     - [x] Exit on mouse movement
     - [x] Select monitor (1...9 / 0: all)
@@ -49,11 +49,12 @@ Features & Benefits RPS 4 Beta
     - [ ] Record last x photos shown / Resume with last picture, have last # history available?
     - [ ] Update checker / (automatic) installer (include exiftool/ufraw)
 
-
 Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Random-Photo-Screensaver/issues/new) or [online form on abScreensavers.com](http://www.abscreensavers.com/contact)
 
 Bugs
 ====
+- [ ] Limit history ##,### entries to avoid potential out of memory crash
+- [ ] Cache config settings in C# as playing videos causes DOM to be slow/not available
 - [x] Store settings from Screen saver Config (add Save button?)
 - [x] Fix single quotes in file/folder names
 - [x] Stretch small images
@@ -61,4 +62,3 @@ Bugs
 - [x] Don't show images outside folder select (purge from DB?)
 - [x] Set correct screensaver bounds in preview
 - [x] Config: Disable show selected folders when in manual edit mode.
-- [ ] Cache config settings in C# as playing videos causes DOM to be slow/not available
