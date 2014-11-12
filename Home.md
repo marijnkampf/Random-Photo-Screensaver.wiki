@@ -53,8 +53,8 @@ Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Rando
 
 Bugs
 ====
-- [ ] Limit history ##,### entries to avoid potential out of memory crash
 - [ ] Cache config settings in C# as playing videos causes DOM to be slow/not available
+- [x] Limit history ##,### entries to avoid potential out of memory crash
 - [x] Store settings from Screen saver Config (add Save button?)
 - [x] Fix single quotes in file/folder names
 - [x] Stretch small images
