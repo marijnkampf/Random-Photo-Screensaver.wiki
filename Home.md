@@ -54,6 +54,8 @@ Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Rando
 Bugs
 ====
 - [ ] Cache config settings in C# as playing videos causes DOM to be slow/not available
+- [ ] Save hidden attributes
+- [ ] Re-read database content (after changing hidden folder/file settings)
 - [x] Limit history ##,### entries to avoid potential out of memory crash
 - [x] Store settings from Screen saver Config (add Save button?)
 - [x] Fix single quotes in file/folder names
