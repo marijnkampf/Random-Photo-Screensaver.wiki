@@ -57,6 +57,10 @@ Bugs
 - [ ] Save hidden attributes
 - [ ] Re-read database content (after changing hidden folder/file settings)
 - [ ] Shortcut keys using ctrl/shift/alt when exit on keyboard is switched on
+- [ ] Allow mouse movements for 1.5 seconds after closing config
+- [ ] Having to press Esc twice after showing and hiding config screen
+- [ ] Fix config search / highlight
+- [ ] Hide/show mouse cursor Config screen
 - [x] Limit history ##,### entries to avoid potential out of memory crash
 - [x] Store settings from Screen saver Config (add Save button?)
 - [x] Fix single quotes in file/folder names
