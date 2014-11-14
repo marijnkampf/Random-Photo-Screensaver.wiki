@@ -53,6 +53,7 @@ Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Rando
 
 Bugs
 ====
+- [ ] Apply button for folder changes / apply changes when config screen closed
 - [ ] Cache config settings in C# as playing videos causes DOM to be slow/not available
 - [ ] Save hidden attributes
 - [ ] Re-read database content (after changing hidden folder/file settings)
