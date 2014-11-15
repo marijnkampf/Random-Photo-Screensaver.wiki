@@ -63,6 +63,7 @@ Bugs
 - [ ] Allow mouse movements for 1.5 seconds after closing config
 - [ ] Having to press Esc twice after showing and hiding config screen
 - [ ] Fix config search / highlight
+- [ ] Keypress on preview breaks
 - [ ] Hide/show mouse cursor Config screen
 - [x] Limit history ##,### entries to avoid potential out of memory crash
 - [x] Store settings from Screen saver Config (add Save button?)
