@@ -54,6 +54,7 @@ Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Rando
 Bugs
 ====
 - [ ] Bug: Config won't be processed in 1 out of 5 Preview button clicks
+- [ ] Run only one rps4.exe process
 - [ ] Apply button for folder changes / apply changes when config screen closed
 - [x] Cache config settings in C# as playing videos causes DOM to be slow/not available
 - [ ] Save hidden attributes
