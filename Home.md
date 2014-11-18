@@ -53,18 +53,17 @@ Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Rando
 
 Bugs
 ====
-- [ ] Bug: Config won't be processed in 1 out of 5 Preview button clicks
-- [ ] Run only one rps4.exe process
+- [ ] Allow mouse movements for 1.5 seconds after closing config
+- [ ] Add highlight back to config search
 - [ ] Apply button for folder changes / apply changes when config screen closed
-- [x] Cache config settings in C# as playing videos causes DOM to be slow/not available
 - [ ] Save hidden attributes
 - [ ] Re-read database content (after changing hidden folder/file settings)
-- [ ] Shortcut keys using ctrl/shift/alt when exit on keyboard is switched on
-- [ ] Allow mouse movements for 1.5 seconds after closing config
-- [ ] Having to press Esc twice after showing and hiding config screen
-- [ ] Fix config search / highlight
-- [ ] Keypress on preview breaks
-- [ ] Hide/show mouse cursor Config screen
+- [x] Bug: Config won't be processed in 1 out of 5 Preview button clicks
+- [x] Run only one rps4.exe process
+- [x] Cache config settings in C# as playing videos causes DOM to be slow/not available
+- [x] Shortcut keys using ctrl/shift/alt when exit on keyboard is switched on
+- [x] Having to press Esc twice after showing and hiding config screen
+- [x] Hide/show mouse cursor Config screen
 - [x] Limit history ##,### entries to avoid potential out of memory crash
 - [x] Store settings from Screen saver Config (add Save button?)
 - [x] Fix single quotes in file/folder names
