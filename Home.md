@@ -20,6 +20,8 @@ Features & Benefits RPS 4 Beta
     - [x] Clock (none, current time, running time)
     - [x] Filenames
     - [x] Fit images to screen
+    - [ ] Zoom images to cover full screen
+        - [ ] Cut off point for portrait pictures (as in Google Chromecast)
     - [x] Don't scale up small images
 - Slideshow
     - Ordering
