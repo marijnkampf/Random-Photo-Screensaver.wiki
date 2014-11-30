@@ -55,6 +55,7 @@ Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Rando
 
 Bugs
 ====
+- [ ] Fix not loading of config.html
 - [ ] Allow mouse movements for 1.5 seconds after closing config
 - [ ] Add highlight back to config search
 - [ ] Apply button for folder changes / apply changes when config screen closed
