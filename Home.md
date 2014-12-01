@@ -55,6 +55,13 @@ Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Rando
 
 Bugs
 ====
+- Installer
+  - [ ] Set screensaver for current user (rather than admin)
+- Random Photo Screensaver
+- [ ] Network drives/folders in folder treeview
+- [ ] Still in the initial opening of Settings, I couldn't deselect/select the random timing option.  I set min and max to 30s, but the checkbox wouldn't go away.  When I closed settings, then opened again from Screensaver Options, the check was unselected.
+- [ ] In the initial opening of Settings, I turned off the clock on both screens, but when running the preview (and subsequently opening the settings again) the clock was displayed on Monitor #2.
+- [ ] The bug is back where 2 panoramic images show up (1 on each screen) when starting the screensaver, but then works normally in panorama mode for all subsequent images.
 - [x] Fix not loading of config.html
 - [ ] Allow mouse movements for 1.5 seconds after closing config
 - [ ] Add highlight back to config search
