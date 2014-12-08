@@ -19,8 +19,8 @@ Features & Benefits RPS 4 Beta
 - Show
     - [x] Clock (none, current time, running time)
     - [x] Filenames
-    - [x] Fit images to screen
-    - [ ] Zoom images to cover full screen
+    - [x] Fit images to screen (in contain and cover modes)
+    - [x] Zoom images to cover full screen
         - [ ] Cut off point for portrait pictures (as in Google Chromecast)
     - [x] Don't scale up small images
 - Slideshow
@@ -50,6 +50,7 @@ Features & Benefits RPS 4 Beta
     - [ ] Kiosk mode (require password/pin for all options but browsing)
     - [x] Record last x photos shown / Resume with last picture, have last # history available?
     - [x] Update checker / (automatic) installer (excludes exiftool/ufraw)
+    - [x] File log for debugging images caused a crash (log stored before image is shown)
 
 Suggest a new feature by [opening an issue](https://github.com/marijnkampf/Random-Photo-Screensaver/issues/new) or [online form on abScreensavers.com](http://www.abscreensavers.com/contact)
 
