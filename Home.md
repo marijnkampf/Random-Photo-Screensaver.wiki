@@ -59,6 +59,7 @@ Bugs
 - Installer
   - [x] Set screensaver for current user (rather than admin)
   - [ ] install doesn't create or update shortcuts, even if the option is unselected to not install shortcuts.
+  - [ ] Uninstaller doesn't remove sqlite files for non admin user.
 - Random Photo Screensaver
 - [ ] Network drives/folders in folder treeview
 - [x] Still in the initial opening of Settings, I couldn't deselect/select the random timing option.  I set min and max to 30s, but the checkbox wouldn't go away.  When I closed settings, then opened again from Screensaver Options, the check was unselected.
