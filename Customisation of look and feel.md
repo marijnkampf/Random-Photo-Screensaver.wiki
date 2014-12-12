@@ -2,7 +2,7 @@ You can customise the look and feel of the screensaver, at the moment it require
 
 How to
 ======
-Open the file **C:\Program Files (x86)\abscreensavers.com\Random Photo Screensaver\data\css\_custom.monitor.css** in an editor **save as custom.monitor.css** in the same folder. 
+Open the file **C:\Program Files (x86)\abscreensavers.com\Random Photo Screensaver\data\css\\_custom.monitor.css** in an editor **save as custom.monitor.css** in the same folder. 
 
 	/*** 
 	 * Generic info text shown on monitors 
