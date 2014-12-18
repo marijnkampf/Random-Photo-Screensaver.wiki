@@ -23,6 +23,7 @@ Features & Benefits RPS 4 Beta
     - [x] Zoom images to cover full screen
         - [ ] Cut off point for portrait pictures (as in Google Chromecast)
     - [x] Don't scale up small images
+    - x ] Same image on each monitor
 - Slideshow
     - Ordering
         - [x] Sequential
