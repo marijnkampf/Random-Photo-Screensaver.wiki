@@ -62,8 +62,11 @@ Bugs
   - [ ] install doesn't create or update shortcuts, even if the option is unselected to not install shortcuts.
   - [ ] Uninstaller doesn't remove sqlite files for non admin user.
   - [ ] Add ignore this update option
+
 - Random Photo Screensaver
 - [ ] Network drives/folders in folder treeview
+- [ ] If no folder selected (in copy and paste view) treeview computer (all drives checked), but no folders are included
+- [ ] Remove No images found in folder(s)... once images are found
 - [x] Still in the initial opening of Settings, I couldn't deselect/select the random timing option.  I set min and max to 30s, but the checkbox wouldn't go away.  When I closed settings, then opened again from Screensaver Options, the check was unselected.
 - [x] In the initial opening of Settings, I turned off the clock on both screens, but when running the preview (and subsequently opening the settings again) the clock was displayed on Monitor #2.
 - [x] The bug is back where 2 panoramic images show up (1 on each screen) when starting the screensaver, but then works normally in panorama mode for all subsequent images.
