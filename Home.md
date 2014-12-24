@@ -49,6 +49,7 @@ Features & Benefits RPS 4 Beta
 - Miscellaneous
     - [ ] Load website
     - [ ] Kiosk mode (require password/pin for all options but browsing)
+    - [ ] Change wallpaper every x minutes (keep RPS in memory)
     - [x] Record last x photos shown / Resume with last picture, have last # history available?
     - [x] Update checker / (automatic) installer (excludes exiftool/ufraw)
     - [x] File log for debugging images caused a crash (log stored before image is shown)
