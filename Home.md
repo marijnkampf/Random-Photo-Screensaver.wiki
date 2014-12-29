@@ -23,7 +23,7 @@ Features & Benefits RPS 4 Beta
     - [x] Zoom images to cover full screen
         - [ ] Cut off point for portrait pictures (as in Google Chromecast)
     - [x] Don't scale up small images
-    - x ] Same image on each monitor
+    - [x] Same image on each monitor
 - Slideshow
     - Ordering
         - [x] Sequential
@@ -46,6 +46,7 @@ Features & Benefits RPS 4 Beta
 - Configuration
     - [x] Allow css local settings/layout override 
     - [ ] Use GUI to alter fonts/positions/colours/etc of elements (clock, filename, ...)
+    - [ ] Ignore database (manually reading/updating)
 - Miscellaneous
     - [ ] Load website
     - [ ] Kiosk mode (require password/pin for all options but browsing)
@@ -65,6 +66,7 @@ Bugs
   - [ ] Add ignore this update option
 
 - Random Photo Screensaver
+- [ ] Images not updating on Windows XP dual setup
 - [ ] Network drives/folders in folder treeview
 - [ ] If no folder selected (in copy and paste view) treeview computer (all drives checked), but no folders are included
 - [ ] Remove No images found in folder(s)... once images are found
