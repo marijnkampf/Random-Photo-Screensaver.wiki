@@ -7,8 +7,11 @@ Features & Benefits RPS 4 Beta
     - [x] Photo formats
     - [x] Animated gifs
     - [x] Videos
+         - [ ] Improve video controls (play whole video, play xx seconds of video, random start position)
     - [x] Stretch panoramas
     - [x] RAW files
+    - [ ] Cache networked files
+
 - Image database (instant access to all file once indexed)
     - [ ] Filters on filename / metadata
     - [x] Hide system attribute hidden files
@@ -69,16 +72,16 @@ Bugs
 - [ ] Images not updating on Windows XP dual setup
 - [ ] Network drives/folders in folder treeview
 - [ ] If no folder selected (in copy and paste view) treeview computer (all drives checked), but no folders are included
-- [ ] Remove No images found in folder(s)... once images are found
-- [x] Still in the initial opening of Settings, I couldn't deselect/select the random timing option.  I set min and max to 30s, but the checkbox wouldn't go away.  When I closed settings, then opened again from Screensaver Options, the check was unselected.
-- [x] In the initial opening of Settings, I turned off the clock on both screens, but when running the preview (and subsequently opening the settings again) the clock was displayed on Monitor #2.
-- [x] The bug is back where 2 panoramic images show up (1 on each screen) when starting the screensaver, but then works normally in panorama mode for all subsequent images.
-- [x] Fix not loading of config.html
 - [ ] Allow mouse movements for 1.5 seconds after closing config
 - [ ] Add highlight back to config search
 - [ ] Apply button for folder changes / apply changes when config screen closed
 - [ ] Save hidden attributes
-- [ ] Re-read database content (after changing hidden folder/file settings)
+- [x] Remove No images found in folder(s)... once images are found
+- [x] Still in the initial opening of Settings, I couldn't deselect/select the random timing option.  I set min and max to 30s, but the checkbox wouldn't go away.  When I closed settings, then opened again from Screensaver Options, the check was unselected.
+- [x] In the initial opening of Settings, I turned off the clock on both screens, but when running the preview (and subsequently opening the settings again) the clock was displayed on Monitor #2.
+- [x] The bug is back where 2 panoramic images show up (1 on each screen) when starting the screensaver, but then works normally in panorama mode for all subsequent images.
+- [x] Fix not loading of config.html
+- [x] Re-read database content (after changing hidden folder/file settings)
 - [x] Bug: Config won't be processed in 1 out of 5 Preview button clicks
 - [x] Run only one rps4.exe process
 - [x] Cache config settings in C# as playing videos causes DOM to be slow/not available
