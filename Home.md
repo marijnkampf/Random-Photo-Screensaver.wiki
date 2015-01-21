@@ -57,6 +57,18 @@ Features & Benefits RPS 4 Beta
           /a "C:\Program Files\abscreensavers.com\Random Photo Screensaver\RPS4.exe"
     - [x] /c
           Open RPS configuration screen
+    - [x] /t hwnd [hwnd]
+          /p hwnd [hwnd]
+          Preview screensaver
+          /p 8456 23247
+    - [x] /on
+          Enable screensaver in registry
+    - [x] /off
+          Disable screensaver in registry
+    - [x] /w
+          Set random wallpaper
+    - [ ] /f [path]
+          Run random screensaver on specified path (including database/caching settings)
 - Miscellaneous
     - [ ] Load website
     - [ ] Kiosk mode (require password/pin for all options but browsing)
