@@ -50,6 +50,13 @@ Features & Benefits RPS 4 Beta
     - [x] Allow css local settings/layout override 
     - [ ] Use GUI to alter fonts/positions/colours/etc of elements (clock, filename, ...)
     - [ ] Ignore database (manually reading/updating)
+- Command Line
+    - [ ] Update command line in FAQ/help
+    - [x] /a [path] 
+          Sets [path] as current screensaver, example:
+          /a "C:\Program Files\abscreensavers.com\Random Photo Screensaver\RPS4.exe"
+    - [x] /c
+          Open RPS configuration screen
 - Miscellaneous
     - [ ] Load website
     - [ ] Kiosk mode (require password/pin for all options but browsing)
