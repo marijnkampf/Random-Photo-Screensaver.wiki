@@ -88,6 +88,7 @@ Bugs
   - [ ] Add ignore this update option
 
 - Random Photo Screensaver
+- [ ] Filter not always coming on
 - [ ] Images not updating on Windows XP dual setup
 - [ ] Network drives/folders in folder treeview
 - [ ] If no folder selected (in copy and paste view) treeview computer (all drives checked), but no folders are included
