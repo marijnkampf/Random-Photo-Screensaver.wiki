@@ -35,6 +35,7 @@ Features & Benefits RPS 4 Beta
     - [x] Navigate through previous photos (left/right keys)
     - [x] Use shift, ctrl + alt to skip multiple images
     - [x] Additional & selectable transition animations/effects
+        - [ ] Pan and zoom (Ken Burns effect)
 - Keyboard shortcuts
     - [x] Exit on mouse movement
     - [x] Select monitor (1...9 / 0: all)
@@ -43,6 +44,7 @@ Features & Benefits RPS 4 Beta
     - [x] Open current file(s) in custom editor [ctrl + e]
     - [x] Automatically rotate images according to exif data
     - [x] Rotate (Exif save)
+    - [ ] Blacklist image (added metadata?)
 - Wallpapers
     - [x] Set wallpaper (never, daily, every run)
     - [x] Set wallpaper from shortcut (W key)
@@ -88,15 +90,16 @@ Bugs
   - [ ] Add ignore this update option
 
 - Random Photo Screensaver
-- [ ] Filter not always coming on
+- [x] Filter not always coming on
 - [ ] Images not updating on Windows XP dual setup
 - [ ] Network drives/folders in folder treeview
 - [ ] If no folder selected (in copy and paste view) treeview computer (all drives checked), but no folders are included
 - [ ] Allow mouse movements for 1.5 seconds after closing config
 - [ ] Add highlight back to config search
-- [ ] Apply button for folder changes / apply changes when config screen closed
-- [ ] Save hidden attributes
+- [x] Apply button for folder changes / apply changes when config screen closed
+- [x] Save hidden attributes
 - [ ] If exclude subfolders is checked and a folder with subfolders is selected it checks all of the subfolders.
+- [ ] Rotate image not updated after previous/next navigation when filters are enabled.
 - [x] Remove No images found in folder(s)... once images are found
 - [x] Still in the initial opening of Settings, I couldn't deselect/select the random timing option.  I set min and max to 30s, but the checkbox wouldn't go away.  When I closed settings, then opened again from Screensaver Options, the check was unselected.
 - [x] In the initial opening of Settings, I turned off the clock on both screens, but when running the preview (and subsequently opening the settings again) the clock was displayed on Monitor #2.
