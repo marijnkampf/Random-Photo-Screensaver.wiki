@@ -96,10 +96,11 @@ Bugs
 - [ ] If no folder selected (in copy and paste view) treeview computer (all drives checked), but no folders are included
 - [ ] Allow mouse movements for 1.5 seconds after closing config
 - [ ] Add highlight back to config search
+- [ ] Rotate image not updated after previous/next navigation when filters are enabled.
+- [ ] If exclude subfolders is checked and a folder with subfolders is selected it checks all of the subfolders in green rather than greyed out.
+- [x] If exclude subfolders is checked and a folder with subfolders is selected it checks all of the subfolders.
 - [x] Apply button for folder changes / apply changes when config screen closed
 - [x] Save hidden attributes
-- [ ] If exclude subfolders is checked and a folder with subfolders is selected it checks all of the subfolders.
-- [ ] Rotate image not updated after previous/next navigation when filters are enabled.
 - [x] Remove No images found in folder(s)... once images are found
 - [x] Still in the initial opening of Settings, I couldn't deselect/select the random timing option.  I set min and max to 30s, but the checkbox wouldn't go away.  When I closed settings, then opened again from Screensaver Options, the check was unselected.
 - [x] In the initial opening of Settings, I turned off the clock on both screens, but when running the preview (and subsequently opening the settings again) the clock was displayed on Monitor #2.
