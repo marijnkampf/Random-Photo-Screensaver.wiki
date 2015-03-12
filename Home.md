@@ -7,13 +7,13 @@ Features & Benefits RPS 4 Beta
     - [x] Photo formats
     - [x] Animated gifs
     - [x] Videos
-         - [ ] Improve video controls (play whole video, play xx seconds of video, random start position)
+         - [x] Improve video controls (play whole video, play xx seconds of video, random start position)
     - [x] Stretch panoramas
     - [x] RAW files
     - [ ] Cache networked files
 
 - Image database (instant access to all file once indexed)
-    - [ ] Filters on filename / metadata
+    - [x] Filters on filename / metadata
     - [x] Hide system attribute hidden files
     - [x] Better/easier selection of folders to include / exclude
     - [x] Exclude all subfolders
